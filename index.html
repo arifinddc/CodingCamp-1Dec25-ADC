@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">ADC</div>
+        
+        <div class="nav-links">
+            <a href="#home" class="nav-item">Home</a> 
+            <a href="#home" class="nav-item">Our Profile</a> 
+            <a href="#headquarter" class="nav-item">Portofolio</a> 
+            <a href="#message-us" class="nav-item">Message Us</a> 
+        </div>
+    </nav>
+
+    <main class="container">
+        
+        <section id="home" class="section-welcome">
+            <h1 id="welcomeMessage" class="title-main">Hi [Name Placeholder], Welcome To Website</h1>
+            <p class="subtitle">Ini adalah website latihan pertama</p>
+        </section>
+
+        <div class="banner-placeholder">
+            1366x578
+        </div>
+        
+        <section id="headquarter" class="section-headquarter">
+            <h2 class="title-section">Our Headquarter</h2>
+            <div class="headquarter-list">
+                <div class="headquarter-item">
+                    <div class="circle"></div>
+                    <p>Jakarta</p>
+                </div>
+                <div class="headquarter-item">
+                    <div class="circle"></div>
+                    <p>Bandung</p>
+                </div>
+                <div class="headquarter-item">
+                    <div class="circle"></div>
+                    <p>Surabaya</p>
+                </div>
+            </div>
+        </section>
+
+
+        <footer id="message-us" class="section-message">
+            <h2 class="title-section">Message Us</h2>
+            <div class="message-content">
+                
+                <form id="messageForm" class="message-form">
+                    <div class="form-group">
+                        <label for="nama">Nama</label>
+                        <span class="separator">:</span>
+                        <input type="text" id="nama" name="nama" value="" placeholder="Nama Anda" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="tanggalLahir">Tanggal Lahir</label>
+                        <span class="separator">:</span>
+                        <input type="date" id="tanggalLahir" name="tanggalLahir" value="" required>
+                    </div>
+
+                    <div class="form-group form-group-radio">
+                        <label>Jenis Kelamin</label>
+                        <span class="separator">:</span>
+                        <div class="radio-group">
+                            <label><input type="radio" name="jenisKelamin" value="Laki-Laki" checked> Laki-Laki</label>
+                            <label><input type="radio" name="jenisKelamin" value="Perempuan"> Perempuan</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group form-group-textarea">
+                        <label for="pesan">Pesan</label>
+                        <span class="separator">:</span>
+                        <textarea id="pesan" name="pesan" placeholder="Tulis Pesan Anda" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="button-submit">Submit</button>
+                </form>
+                
+                <div class="output-box">
+                    <p id="currentTime">Current time : [Loading...]</p> 
+                    
+                    <div id="outputMessage" class="output-data">
+                        
+                    </div>
+                </div>
+            </div>
+            
+            <p class="created-by">Created By ADC</p>
+        </footer>
+    </main>
+</body>
+</html>

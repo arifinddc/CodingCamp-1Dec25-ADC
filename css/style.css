@@ -1,0 +1,297 @@
+/* RESET DAN FONT DASAR */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    background-color: #fff;
+}
+
+/* SMOTH SCROLLING (Agar navigasi anchor lebih halus) */
+html {
+    scroll-behavior: smooth;
+}
+
+/* CONTAINER UTAMA */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* NAVIGATION BAR */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    border-bottom: 1px solid #ccc;
+    background-color: #fff;
+}
+
+/* LOGO: Teks */
+.logo {
+    font-size: 1.5rem; 
+    font-weight: bold;
+    color: #333;
+    padding: 0; 
+}
+
+.nav-links {
+    display: flex;
+    gap: 1rem;
+}
+
+.nav-item {
+    text-decoration: none;
+    color: #333;
+    padding: 0.5rem; 
+}
+.nav-item:hover {
+    color: #007bff;
+}
+
+/* SECTIONS PADDING */
+.section-welcome, 
+.section-headquarter,
+.section-message,
+.section-portofolio {
+    padding: 2rem 0;
+}
+
+
+/* WELCOME SECTION */
+.title-main {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    color: #666;
+    margin-bottom: 2rem;
+}
+
+/* BANNER PLACEHOLDER */
+.banner-placeholder {
+    width: 100%;
+    height: 578px;
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #999;
+    margin-bottom: 4rem;
+}
+
+
+/* HEADQUARTER SECTION / PORTOFOLIO SECTION */
+.title-section {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+    border-top: 1px solid #ccc;
+    padding-top: 1.5rem;
+}
+
+.headquarter-list {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 1rem;
+    text-align: center;
+}
+
+.headquarter-item {
+    width: 30%; 
+    min-width: 120px;
+}
+
+.circle {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 2px solid #333;
+    margin: 0 auto 0.5rem;
+}
+
+/* MESSAGE US FORM & OUTPUT */
+.message-content {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 2rem;
+    border-top: 1px solid #ccc;
+    padding-top: 1.5rem;
+}
+
+.message-form {
+    width: 100%;
+    max-width: 550px; 
+}
+
+.form-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.form-group-textarea {
+    align-items: flex-start;
+}
+
+/* Penyesuaian tampilan Jenis Kelamin agar rapi */
+.form-group-radio {
+    align-items: center; 
+}
+
+.form-group label {
+    width: 100px;
+    text-align: right;
+    padding-right: 0.5rem;
+    flex-shrink: 0;
+}
+
+.separator {
+    margin-right: 0.5rem;
+}
+
+.form-group input[type="text"],
+.form-group input[type="date"],
+.form-group textarea {
+    flex-grow: 1;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+}
+
+.form-group textarea {
+    height: 100px;
+    resize: none;
+}
+
+.radio-group {
+    display: flex;
+    gap: 1rem;
+}
+
+.button-submit {
+    background-color: #fff;
+    border: 1px solid #333;
+    padding: 0.5rem 1.5rem;
+    cursor: pointer;
+    margin-top: 1rem;
+    margin-left: 110px; 
+}
+.button-submit:hover {
+    background-color: #333;
+    color: white;
+}
+
+.output-box {
+    flex-grow: 1;
+    padding: 1rem;
+    border: 1px solid #333;
+    background-color: #fff;
+    min-height: 250px;
+}
+
+.output-data {
+    margin-top: 1rem;
+    line-height: 1.5;
+}
+
+.created-by {
+    text-align: right;
+    font-size: 0.75rem;
+    color: #999;
+    padding-top: 1rem;
+}
+
+.error-message {
+    color: red;
+    margin-top: 0.5rem;
+    margin-left: 110px; 
+    font-size: 0.9rem;
+}
+
+
+/* MEDIA QUERIES (Responsif) */
+/* Desktop/Tablet Besar */
+@media (min-width: 1024px) {
+    .message-content {
+        flex-wrap: nowrap;
+    }
+    .message-form {
+        width: 50%;
+    }
+    .output-box {
+        width: 50%;
+    }
+}
+
+/* Tablet Layout */
+@media (max-width: 768px) {
+    .banner-placeholder {
+        height: 300px;
+        margin-bottom: 2rem;
+    }
+    .headquarter-list {
+        justify-content: center;
+        gap: 2rem;
+    }
+    .headquarter-item {
+        width: 40%;
+    }
+    .form-group label {
+        width: 90px;
+    }
+    .button-submit, .error-message {
+        margin-left: 100px; 
+    }
+}
+
+/* Mobile Layout */
+@media (max-width: 480px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 0.5rem 1rem;
+    }
+    .nav-links {
+        flex-direction: column;
+        gap: 0;
+        width: 100%;
+        margin-top: 0.5rem;
+    }
+    .nav-item {
+        padding: 0.3rem 0;
+    }
+    
+    .form-group {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .form-group label, .separator {
+        width: auto;
+        text-align: left;
+        padding-right: 0;
+    }
+    .form-group input, .form-group textarea {
+        width: 100%;
+    }
+    .radio-group {
+        margin-top: 0.5rem;
+    }
+    
+    .button-submit, .error-message {
+        margin-left: 0;
+        width: 100%;
+    }
+}
